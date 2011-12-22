@@ -4,3 +4,4 @@ Possible future features:
 3. [Apps/Server] Parking meter (server needs to record a timestamp when the car is turned off).  
 4. [Hardware/Firmware] USB firmware flashing capability.  
 5. [Hardware/Firmware] Wifi add-on module for close proximity access.  
+6. [Hardware/Firmware] Motion detection sensor add-on to send alerts by text or push notification
