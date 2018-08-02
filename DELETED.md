@@ -1,0 +1,1 @@
+Deleted - please see [OVMS v3 User Guide](https://docs.google.com/document/d/16JrXR7rybp-18DrEoeh1rg6GqQT_jVBvhaXh2oEWRHw/edit#)
