@@ -1,4 +1,3 @@
-_Possible future features:_  
 1. **[Hardware/Firmware]** An speedometer add-on featuring a car LCD. **[WIP]**  
 2. **[Apps/Server]** Parking meter (server needs to record a timestamp when the car is turned off). **[DONE]**  
 3. **[App/Server]** Charging and energy consumption history (suggested by Jessie).  
